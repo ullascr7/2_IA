@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_CMD = '"C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe"'
+        DOCKER_CMD = '"C:\\Users\\Student-A\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe"'
         DOCKERHUB_IMAGE = "ullas9011/my-java-app:latest"
         SONAR_PROJECT_KEY = "my-project"
     }
