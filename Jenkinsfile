@@ -23,7 +23,7 @@ pipeline {
         stage('Push to Docker Hub') {
             steps {
                 withCredentials([usernamePassword(credentialsId: 'dockerhub', usernameVariable: 'DOCKER_USER', passwordVariable: 'DOCKER_PASS')]) {
-                    bat "echo %DOCKER_PASS% | ${DOCKER_CMD} login -u %DOCKER_USER% --password-stdin"
+                    bat "${DOCKER_CMD} login -u %DOCKER_USER% -p %DOCKER_PASS%"
                     bat "${DOCKER_CMD} push ${DOCKERHUB_IMAGE}"
                 }
             }
